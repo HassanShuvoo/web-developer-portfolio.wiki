@@ -1,3 +1,1 @@
-<p align="center">
-  <img src="https://i.postimg.cc/66Gvdmvg/In-Shot-20250327-161754725.jpg" alt="Screenshot" width="600">
-</p>
+[![In-Shot-20250327-161754725.jpg](https://i.postimg.cc/66Gvdmvg/In-Shot-20250327-161754725.jpg)](https://postimg.cc/grmjp44H)
