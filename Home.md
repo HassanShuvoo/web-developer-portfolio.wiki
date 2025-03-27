@@ -1,1 +1,1 @@
-[![In-Shot-20250327-161754725.jpg](https://i.postimg.cc/66Gvdmvg/In-Shot-20250327-161754725.jpg)](https://postimg.cc/grmjp44H)
+<img src="[![In-Shot-20250327-161754725.jpg](https://i.postimg.cc/66Gvdmvg/In-Shot-20250327-161754725.jpg)](https://postimg.cc/grmjp44H)" alt="Course Edit Page" width="300">
